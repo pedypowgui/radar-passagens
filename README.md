@@ -1,0 +1,13 @@
+## Checkpoint 1 - Quem é a PassHub
+
+A PassHub é uma startup que faz a curadoria de preços de passagens, ela utiliza IA para centralizar informações, como o preço. A empresa visa facilitar a busca do usuário por passagens mais baratas e custo-benefício. O principal cliente da PassHub é o viajante que busca ter a maior economia possível em uma viagem.
+
+O preço de passagens têm essa grande variância de preço porque as companhias ajustam os valores em tempo real, de acordo com a procura, quantidade de assentos restantes, época do ano e data da viagem.
+
+Ao propor esse desafio a PassHub promove tanto a evolução de sua empresa quanto de estudantes que buscam a primeira oportunidade no mercado de trabalho. Isso porque ela pode testar diversas soluções reais ao mesmo tempo e, futuramente, adaptá-las ao ambiente real da empresa. Com o desafio, estudantes também têm a chance de ter uma experiência para colocar em seu repertório ou atuar na própria empresa.
+
+## Checkpoint 2 - Entendendo o problema
+
+O usuário que acessa o sistema procura as passagens mais baratas para um lugar que ele deseja. Assim, as passagens da tela inicial da aplicação devem ser baseadas no perfil do usuário, proporcionando uma recomendação mais precisa com base nos seus gostos e preços. Essa prática também elimina o trabalho de se redirecionar a outra aba do sistema para pesquisar uma viagem específica. Caso o usuário esteja acessando pela primeira vez o sistema ou ainda não tenha informações suficientes para essa recomendação, a ideia principal é recomendar as passagens com maiores baixas nos preços, captando assim sua atenção.
+
+A classificação dos preços das passagens será realizada com base nas seguintes regras: valor igual ou menor que 15% da média dos últimos 3 meses é um bom preço; Valor entre 5% e 14,99% abaixo da média é um preço aceitável; Valor entre 5% abaixo e 5% acima da média é o preço padrão; Valor superior a 5% acima da média é um preço elevado. O impacto de um erro desse sistema pode trazer altos prejuízos tanto para o cliente quanto para a empresa, para isso, um histórico acessível ao usuário com os preços da passagem nos últimos 3 meses se faz essencial, para que em caso de dúvidas ele consiga realizar uma consulta manual e não tenha grandes prejuízos.
