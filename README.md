@@ -1,3 +1,13 @@
+# Radar de Preço e Passagens
+
+## O que esse projeto faz
+Esse projeto existe para ajudar a empresa PassHub com o processo de curadoria de preços de passagens. 
+
+A ideia é centralizar informações dos valores das passagens, manter um histórico desses preços e, a partir dos dados adquiridos, identificar e mostrar ao usuário se o preço atual está acima da média, abaixo ou dentro do valor padrão.
+
+## Quem é o usuário
+O principal usuário do sistema é o viajante que busca o valor mais acessível para pagar em suas passagens de maneira rápida e eficaz, porém, não sabe como encontrar essas informações e quer saber se a cotação atual da passagem é um bom ou mau negócio.
+
 ## Checkpoint 1 - Quem é a PassHub
 
 A PassHub é uma startup que faz a curadoria de preços de passagens, ela utiliza IA para centralizar informações, como o preço. A empresa visa facilitar a busca do usuário por passagens mais baratas e custo-benefício. O principal cliente da PassHub é o viajante que busca ter a maior economia possível em uma viagem.
